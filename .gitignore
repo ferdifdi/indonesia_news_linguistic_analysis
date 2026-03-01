@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Large data files
+ind_news_*/
+*.tar.gz
+*.gz
+model/
+processed/tokenised/
+processed/embeddings/
+processed/lda/
+processed/*.parquet
+
+# Keep processed CSVs (small, useful for versioning)
+!processed/*.csv
+
+# Figures (regeneratable)
+figures/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace

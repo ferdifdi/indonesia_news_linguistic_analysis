@@ -1,0 +1,28 @@
+# Python 3.11 required — see .python-version
+# gensim 4.3.3 caps scipy<1.14 and numpy<2.0, both of which need Python 3.11 wheels
+
+# Core scientific stack
+numpy==1.26.4
+scipy==1.13.1
+pandas==1.5.3
+pyarrow>=14.0.0
+
+# Visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Machine learning
+scikit-learn==1.8.0
+
+# NLP / embeddings
+gensim==4.3.3
+nltk==3.9.1
+cade==1.2.0
+smart_open>=5.0,<7.0   # gensim 4.3.x needs smart_open.compression (added in 3.0); cade works with 6.x despite pinning 1.10.0
+
+# Indonesian NLP
+PySastrawi==1.2.0
+aksara==1.14
+
+# Language detection
+langdetect==1.0.9

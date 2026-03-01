@@ -23,9 +23,6 @@ processed/*.parquet
 # Keep processed CSVs (small, useful for versioning)
 !processed/*.csv
 
-# Figures (regeneratable)
-figures/
-
 # OS
 .DS_Store
 Thumbs.db
